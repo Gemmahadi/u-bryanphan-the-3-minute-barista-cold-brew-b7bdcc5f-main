@@ -2,6 +2,9 @@
 
 The squeeze is where home cold brew goes harsh: pressing the filter
 forces fine, over-extracted particles through. Gravity only.
+Revised after a first check: the ratio stays 100g to 800g, the steep
+stays 14 hours in the fridge, and the secret stays the last words,
+because that is the step every impatient home brewer gets wrong.
 """
 import os
 import pathlib
